@@ -17,8 +17,8 @@ This project implements a **self-hosted large language model (LLM)** with **RAG*
 ## Getting Started
 1. Clone repo:
    ```bash
-   git clone <repo-url>
-   cd self_hosted_llm_rag
+   git clone https://github.com/harish-chary/Customized-Self-hosted-LLM-.git
+   cd Customized-Self-hosted-LLM
    ```
 2. Install dependencies
    ```pip install -r requirements.txt```
